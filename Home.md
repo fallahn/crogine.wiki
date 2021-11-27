@@ -7,7 +7,7 @@ Coming Soon...
 ### Samples
 * [Blocks](https://github.com/fallahn/crogine/tree/master/samples/blocks)  
 * [Crush](https://github.com/fallahn/crogine/tree/master/samples/crush)  
-* [Golf](https://github.com/fallahn/crogine/tree/master/samples/golf) - See [below...](https://github.com/fallahn/crogine/wiki/_new#golf-game)  
+* [Golf](https://github.com/fallahn/crogine/tree/master/samples/golf) - See [below...](https://github.com/fallahn/crogine/wiki#golf-game)  
 * [Islands](https://github.com/fallahn/crogine/tree/master/samples/islands)  
 * [Scratchpad](https://github.com/fallahn/crogine/tree/master/samples/scratchpad) - Testing ground for new ideas
 
