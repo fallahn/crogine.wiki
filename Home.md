@@ -14,6 +14,6 @@ Coming Soon...
 ### Golf Game
 The [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) - also available from [itch.io](https://fallahn.itch.io/vga-golf)  
 Some guides on creating your own content for VGA golf:
-* [Custom Balls]()
-* [Custom Avatars]()
+* [Custom Balls](https://github.com/fallahn/crogine/wiki/Custom-Golf-Balls)
+* [Custom Avatars (version 1.2.0 and higher)]()
 * [Custom Courses]()
