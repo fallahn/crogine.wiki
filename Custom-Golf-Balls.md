@@ -5,9 +5,9 @@ This guide covers creating and adding your own golf balls to the [golf](https://
 
 #### The ball model
 
-Custom balls can be created in any 3D software which supports exporting to [glTF](https://www.khronos.org/gltf/), and in this guide we'll use the free software [Blender](https://www.blender.org/). To create custom balls you'll also need the game engine model importer, which can be built from source in `editor` directory of this repository, or binaries for Windows can be downloaded in the mod-kit from [the itch.io](https://fallahn.itch.io/vga-golf) page. The mod-kit also contains a Blender project with a ball model template.
+Custom balls can be created in any 3D software which supports exporting to [glTF](https://www.khronos.org/gltf/), and in this guide we'll use the free software [Blender](https://www.blender.org/). To create custom balls you'll also need the game engine model importer, which can be built from source in `editor` directory of the [crogine repository](https://github.com/fallahn/crogine/tree/master/editor), or binaries for Windows can be downloaded in the mod-kit from [the itch.io](https://fallahn.itch.io/vga-golf) page. The mod-kit also contains a Blender project with a ball model template.
 
-The ball model geometry is very simple, and also needs very little detail. If you're not using Blender then it is important to note that the measurement units should be set to 1 metre, and that the diametre of the ball is 0.042 units - ie 42mm across.
+The ball model geometry is very simple, and also needs very little detail. If you're not using Blender then it is important to note that the measurement units should be set to metres, and that the diametre of the ball is 0.042 units - ie 42mm across.
 
 [[/images/guides/ball/01.png|Ball Dimensions]]
 
@@ -50,7 +50,7 @@ If all goes well a grey preview of the model will load into the main window. On 
 
 [[/images/guides/ball/07.png|Model Properties]]
 
-Once you are happy that the model imported correctly, click the `Convert` button. If this is not the first time you have imported this particular model, and you wish to preserve the existing material, you can check `Export Model Only`. This will make sure to only overwrite the model data leaving the material data intact. Browser to the `golf/assets/golf/models/` directory and save the file with a suitable name.
+Once you are happy that the model imported correctly, click the `Convert` button. If this is not the first time you have imported this particular model, and you wish to preserve the existing material, you can check `Export Model Only`. This will make sure to only overwrite the model data leaving the material data intact. Browse to the `golf/assets/golf/models/` directory and save the file with a suitable name.
 
 The model will re-open on success and, if you are not using an existing material, will be coloured magenta. In the left hand pane click the `Material` tab. Make sure the Shader Type is set to `Unlit`, the diffuse colour is white, and that `Use Vertex Colours` is checked. The preview window should update to show the correct colours.
 
@@ -72,4 +72,4 @@ Finally, for the game to be able to see the new ball, we need to create a ball d
 
 The tint colour is in normalised (0 - 1) values, as used by Blender and OpenGL. To convert an 8-bit colour simply divide the value for each channel by 255. For example `100 / 255 = 0.392`. Ball models are syncronised across network games via their UIDs. If a ball has no matching UID on a client, then the default ball model is loaded. You must share your ball definition and model files with all clients should you want other players to be able to see them. Save the definition file to the `golf/assets/golf/balls/` directory with the extension `*.ball`. Run the golf game, and if you were successful the new ball will appear in the player customisation menu!
 
-If you create any of your own balls, please share them either here or on the [VGA Golf](https://fallahn.itch.io/vga-golf) page as I would love to see them!
+If you create any of your own balls, please share them either on [Twitter](https://twitter.com/TrederiaGames) or on the [VGA Golf](https://fallahn.itch.io/vga-golf) page as I would love to see them!
