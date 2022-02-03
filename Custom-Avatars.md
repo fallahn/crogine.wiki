@@ -1,5 +1,9 @@
 # Custom Avatars
 
+
+Note that this guide is specific to version 1.2.0 of the game. From version 1.3.0 the avatar format changed. See [here](https://github.com/fallahn/crogine/wiki/Custom-Avatars-130) for an updated guide.
+
+
 From version 1.2.0 custom avatars can be added to the golf game in a similar way to custom golf balls. If you've read the [custom ball guide](https://github.com/fallahn/crogine/wiki/Custom-Golf-Balls) you should have some idea of what to expect, but all the relative points will be covered here too.
 
 Avatars are composed of several files. They require an image atlas containing the frames which make up the sprite animation. They also need a sprite sheet description, as used by all crogine sprites, which describe the frame and animation details. They also need an avatar description file which tells the golf game which sprite sheet to use, as well as metadata used to synchronise avatars across a network game. The first section of the guide covers creating these assets. The second section covers some optional enhancements which can be added to avatars.
