@@ -61,11 +61,11 @@ To export the game data to a configuration file which can be read by VGA Golf, m
 
 [[/images/guides/course/export_hole.png|Export Hole]]
 
-When the file has saved, open it in a text editor to check that the paths cotnained are correct. It should look something like this:
+When the file has saved, open it in a text editor to check that the paths contained are correct. It should look something like this:
 
 [[/images/guides/course/hole_file.png|Hole File]]
 
-If the file paths say something like `set_me` then the custom properties outlined in [Converting the Model](https://github.com/fallahn/crogine/wiki/Creating-a-course#Converting-the-Model) and [Baking The Terrain Texture](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2#Baking-the-Terrain-Texture) have not been set. You can also take this opportunity to set the PAR for the hole. A good value is usually the minimum nunmber of strokes it takes to get to the green + 2. This will probably require some play testing, but you can come back and edit the `*.hole` file as often as necessary.
+If the file paths say something like `set_me` then the custom properties outlined in [Converting the Model](https://github.com/fallahn/crogine/wiki/Creating-a-course#Converting-the-Model) and [Baking The Terrain Texture](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2#Baking-the-Terrain-Texture) have not been set. You can also take this opportunity to set the PAR for the hole. A good value is usually the minimum number of strokes it takes to get to the green + 2. This will probably require some play testing, but you can come back and edit the `*.hole` file as often as necessary.
 
 With the hole complete, repeat the process as many times as needed. Because the configuration file allows specifiying a hole model it's entirely possible to create multiple holes with the same model, only placing the tee and pin in different positions. See the included `course_03` holes as an example - only two models are required for all 18 holes.
 

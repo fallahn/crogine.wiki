@@ -1,9 +1,9 @@
-Creating a custom golf course may at first appear daunting, but is in fact reasonably easy to understand once the process is broken down into stages. This guide will attempt to describe those stages to aid in what is hopefully a fun and rewarding experience creating custom content for VGA Golf. The only software required is [Blender](https://www.blender.org/) (although other 3D software will work), and the current version of the mod kit, available in the [repository](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) or on [itch.io](https://fallahn.itch.io/vga-golf). Note that this will not work on bundled app versions of VGA Golf on macOS. You'll need to compile the game from source in order that you can work directly on the file system. Once the course has been create it can be bundled with existing assets in the app bundle.
+Creating a custom golf course may at first appear daunting, but is in fact reasonably easy to understand once the process is broken down into stages. This guide will attempt to describe those stages to aid in what is hopefully a fun and rewarding experience creating custom content for VGA Golf. The only software required is [Blender](https://www.blender.org/) (although other 3D software will work), and the current version of the mod kit, available in the [repository](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) or on [itch.io](https://fallahn.itch.io/vga-golf). Note that this will not work on bundled app versions of VGA Golf on macOS. You'll need to compile the game from source in order that you can work directly on the file system. Once the course has been created it can be bundled with existing assets in the app bundle.
 
 
 
 ## Overview
-A course is made up of one or more holes, and is described to the game through a configuration file. The configuration file is detailed later in this guide, and also has its own document describing the format in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) directory, named `course_format.md`. Making a hole for a course is composed of several steps.
+A course is made up of one or more holes, and is described to the game through a configuration file. The configuration file is [detailed later in this guide](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2#Exporting-to-the-Game), and also has its own document describing the format in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) directory, named `course_format.md`. Making a hole for a course is composed of several steps.
 
  - [Creating the geometry](https://github.com/fallahn/crogine/wiki/Creating-a-course#Creating-the-Geometry). That is the 3D mesh that makes up the terrain seen in the game.
  - [Masking the geometry](https://github.com/fallahn/crogine/wiki/Creating-a-course#Creating-the-Collision-Mask) with collision data. This controls how the ball will interact with different parts of the hole.
@@ -28,7 +28,7 @@ With the preferences still open click the `install` button and browse to the mod
 
 [[/images/guides/course/hole_export.png|Hole Export]]
 
-If you are new to Blender then it will also be worth taking the time to learn a few basic commands. This guide is not a Blender tutorial, although there are plenty out there, such as those by [Grant Abbitt](https://youtube.com/playlist?list=PLn3ukorJv4vuU3ILv3g3xnUyEGOQR-D8J) on YouTube. When creating a hole it's worth knowing basic commands such as switching between Object and Edit mode, switching between Vertex, Edge and Face selection mode, and learning how to Grab, Rotate and Scale geometry. It maybe also be worth looking into tools like the knife tool, basic sculpting, and basic UV editing. If you feel you have a good handle on these topics, then read on!
+If you are new to Blender then it will also be worth taking the time to learn a few basic commands. This guide is not a Blender tutorial, although there are plenty out there, such as those by [Grant Abbitt](https://youtube.com/playlist?list=PLn3ukorJv4vuU3ILv3g3xnUyEGOQR-D8J) on YouTube. When creating a hole it's worth knowing commands such as switching between Object and Edit mode, switching between Vertex, Edge and Face selection mode, and learning how to Grab, Rotate and Scale geometry. It maybe also be worth looking into tools like the knife tool, basic sculpting, and basic UV editing. If you feel you have a good handle on these topics, then read on!
 
 
 
@@ -56,11 +56,11 @@ VGA Golf reads collision data from the hole model by looking at the vertex colou
  - RGB (55,55,55) or (0.216, 0.216, 0.216) normalised: Scrub
  - RGB (65,65,65) or (0.255, 0.255, 0.255) normalised: Stone
 
-To simplify things a bit you can import a palette of these colours directly into Blender. If you don't have palette import enabled, see Setting Up (above) for how to do this. Then go to `file->import->ase` (or kpl) palette. Browse to the mod kit directory and click on the `collision_colours` palette file. Then, when in Edit mode, select the faces you want to paint, for example the faces of the Green, then switch from Edit mode to Vertex Paint mode. Rather than paint directly on the mesh, you can use the face mask button
+To simplify things a bit you can import a palette of these colours directly into Blender. If you don't have palette import enabled, see [Setting Up](https://github.com/fallahn/crogine/wiki/Creating-a-course#Setting-Up) (above) for how to do this. Then go to `file->import->ase` (or kpl) palette. Browse to the mod kit directory and click on the `collision_colours` palette file. Then, when in Edit mode, select the faces you want to paint, for example the faces of the Green, then switch from Edit mode to Vertex Paint mode. Rather than paint directly on the mesh, you can use the face mask button
 
 [[/images/guides/course/face_mask.png|Face Mask]]
 
-to make sure the colour is only applied to the selected faces. On the right open the palette panel, and select the `collision colours` pallete from the name drop down. Here a new swatch of grey colours should appear. Unfortunately Blender loses the name for individual colours on import, however they should be ordered as they are listed above. 
+to make sure the colour is only applied to the selected faces. On the right open the palette panel, and select the `collision colours` palette from the name drop down. Here a new swatch of grey colours should appear. Unfortunately Blender loses the name for individual colours on import, however they should be ordered as they are listed above. 
 
 [[/images/guides/course/palette.png|Palette]]
 
@@ -71,7 +71,7 @@ Selecting the third grey square will set the active colour to that of the Green 
 
 
 #### Assigning Materials
-For each terrain type on the hole geometry, VGA Golf requires a specific material. To this end the `hole_template` file includes a set of materials which are already prepared with terrain name and default textures (although they can be changed to anything you like), as well as being configured in advance for the terrain texture baking step, below. It's probably most practical to assign materials when in the UV Editing workspace in Blender, as it also offers instant feedback and quick iteration on an UV mapping which might be required. To assign a material select the geometry faces in the mesh edit window, click on the materials tab, highlight the appropriate material in the list then click Assign. If the viewport shading is set to Texture then the edit window will immediately update with the new material.
+For each terrain type on the hole geometry, VGA Golf requires a specific material. To this end the `hole_template` file includes a set of materials which are already prepared with terrain name and default textures (although they can be changed to anything you like), as well as being configured in advance for the [terrain texture baking step](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2#Baking-the-Terrain-Texture). It's probably most practical to assign materials when in the UV Editing workspace in Blender, as it also offers instant feedback and quick iteration on an UV mapping which might be required. To assign a material select the geometry faces in the mesh edit window, click on the materials tab, highlight the appropriate material in the list then click Assign. If the viewport shading is set to Texture then the edit window will immediately update with the new material.
 
 [[/images/guides/course/material_assign.png|Assigning Materials]]
 
@@ -95,7 +95,7 @@ The first time the editor is run it needs to be told the working directory of VG
 
 
 #### Converting the Model
-Open the glTF file in the Editor by going to `file->import` and select the `*.glb` file. A dialogue will open listing all of the models found in the glTF file - if there is more than one here make sure to export *only* the selected object from Blender, before trying to import the model again. As the model contains collision data in the vertex colours makes sure that `Convert Vertex Colourspace` is checked, so that colours get converted to their correct linear values. Finally click the `Import` button.
+Open the glTF file in the Editor by going to `file->import` and select the `*.glb` file exported from Blender. A dialogue will open listing all of the models found in the glTF file - if there is more than one here make sure to export *only* the selected object from Blender, before trying to import the model again. As the model contains collision data in the vertex colours make sure that `Convert Vertex Colourspace` is checked, so that colours get converted to their correct linear values. Finally click the `Import` button.
 
 [[/images/guides/course/import_model.png|Import Model]]
 
@@ -109,11 +109,11 @@ Click the convert button, then browse to the model directory inside VGA Golf's a
 
 [[/images/guides/course/material_editor.png|Material Editor]]
 
-The material shader should be set to Unlit for VGA Golf. Vertex Lit shaders will work, but are ignored when the game loads. PBR materials are unsupported by VGA Golf. Click on the Texture tab in the Browser windowto switch to the texture browser, then click Add to load a new texture. Texture images should be stored in the `assets/golf/images/` directory. When the texture is loaded it can be dragged into the Diffuse slot of the material in the Inspector window.
+The material shader should be set to Unlit for VGA Golf. Vertex Lit shaders will work, but are ignored when the game loads. PBR materials are unsupported by VGA Golf. Click on the Texture tab in the Browser window to switch to the texture browser, then click Add to load a new texture. Texture images should be stored in the `assets/golf/images/` directory. When the texture is loaded it can be dragged into the Diffuse slot of the material in the Inspector window.
 
 [[/images/guides/course/material_texture.png|Material Texture]]
 
-This process can be repeated for each material on the model, although as a short cut it is possible to load the materials from an existing hole model, useful if the material data is the same. Click the Material tab in the Browser window then click Open. Browse to the model directory and select the `*.cmt` file for an existing hole model. Its materials are then loaded and displayed in the Browser. Each material can then be dragged to its respective slot in the Inspector window.
+This process can be repeated for each material on the model, although as a short cut it is possible to load the materials from an existing hole model, useful if the material data is the same. Click the Materials tab in the Browser window then click Open. Browse to the model directory and select the `*.cmt` file for an existing hole model. Its materials are then loaded and displayed in the Browser. Each material can then be dragged to its respective slot in the Inspector window.
 
 [[/images/guides/course/material_import.png|Material Import]]
 
