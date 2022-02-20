@@ -24,3 +24,21 @@ Some guides on creating your own content for VGA golf:
 * [Custom Balls](https://github.com/fallahn/crogine/wiki/Custom-Golf-Balls)
 * Custom Avatars [(version 1.2.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars), [(version 1.3.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars-(version-1.3.0))
 * Custom Courses [Part 1](https://github.com/fallahn/crogine/wiki/Creating-a-course), [Part 2](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2)
+
+
+
+### File Format Information
+
+###### General
+[Model Binary Format](https://github.com/fallahn/crogine/blob/master/editor/cro_model_binary.md)
+[Model Definition Format](https://github.com/fallahn/crogine/blob/master/editor/model_definition_format.md)
+[Sprite Sheets]()
+[Audioscapes]()
+[Particle Systems]()
+
+
+###### Golf
+[Ball File Format](https://github.com/fallahn/crogine/blob/master/samples/golf/mod_kit/ball_format.md)
+[Avatar File Format](https://github.com/fallahn/crogine/blob/master/samples/golf/mod_kit/avatar_format.md)
+[Course File Format](https://github.com/fallahn/crogine/blob/master/samples/golf/mod_kit/course_format.md)
+

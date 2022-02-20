@@ -5,13 +5,13 @@ Creating a custom golf course may at first appear daunting, but is in fact reaso
 ## Overview
 A course is made up of one or more holes, and is described to the game through a configuration file. The configuration file is detailed later in this guide, and also has its own document describing the format in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit) directory, named `course_format.md`. Making a hole for a course is composed of several steps.
 
- - Creating the geometry. That is the 3D mesh that makes up the terrain seen in the game.
- - Masking the geometry with collision data. This controls how the ball will interact with different parts of the hole.
- - Assigning materials to the geometry. Each different terrain type requires its own material, that not only defines how it appears in game, but how the game engine assigns the collision mask.
- - Sculpting the landscape. This optional step allows crafting the rolling terrain which appears around the edge of the hole.
- - Baking the terrain texture. This texture (described in the `course_format.md` document in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit)) is used to place in-game generated vegetation, and describe the height map for the surrounding landscape.
- - Placing game data. Each hole needs to have data describing the tee and pin positions, as well as optionally any prop models placed for decoration.
- - Exporting and converting the data from Blender and importing it into the game. This is handled by the software included in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit)
+ - [Creating the geometry](https://github.com/fallahn/crogine/wiki/Creating-a-course#Creating-the-Geometry). That is the 3D mesh that makes up the terrain seen in the game.
+ - [Masking the geometry](https://github.com/fallahn/crogine/wiki/Creating-a-course#Creating-the-Collision-Mask) with collision data. This controls how the ball will interact with different parts of the hole.
+ - [Assigning materials](https://github.com/fallahn/crogine/wiki/Creating-a-course#Assigning-Materials) to the geometry. Each different terrain type requires its own material, that not only defines how it appears in game, but how the game engine assigns the collision mask.
+ - [Sculpting the landscape](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2). This optional step allows crafting the rolling terrain which appears around the edge of the hole.
+ - [Baking the terrain texture](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2). This texture (described in the `course_format.md` document in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit)) is used to place in-game generated vegetation, and describes the height map for the surrounding landscape.
+ - [Placing game data](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2). Each hole needs to have data describing the tee and pin positions, as well as optionally any prop models placed for decoration.
+ - [Exporting and converting](https://github.com/fallahn/crogine/wiki/Creating-a-course#Converting-the-Model) the data from Blender and importing it into the game. This is handled by the software included in the [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_kit)
 
 While these steps are entirely possible in other software, the mod kit also includes some template files and scripts which are intended to speed up the hole creation process, and to which this guide will frequently refer.
 
@@ -122,4 +122,7 @@ The file can now be saved with the new materials, and is ready for use as part o
 [[/images/guides/course/world_model_path.png|Model Path]]
 
 
+
+
+## Part 2
 Part 2 of the guide is [here](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2).
