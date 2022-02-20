@@ -1,10 +1,17 @@
 ### About
-Coming Soon...
+crogine was designed to be a relatively lightweight SDL2 based game engine, aimed at Android mobile devices, written in C++. While the original aim has drifted in recent years (it has been a *long* time since the Android version was tested and probably requires some work to build), crogine is still regularly developed and maintained for Windows, Linux and even macOS. The main feature of crogine is its easily extensible ECS, built-in primitive rendering for quick prototyping with 2D sprites and text, as well as providing full access to the OpenGL 4.1 OpenGLES 2.0 API for advanced usage throughout. The repository contains several samples (see below) and crogine is the game engine behind VGA Golf, avaialable on [itch.io](https://fallahn.itch.io/vga-golf).
 
 ### Building
-Coming Soon...
+The crogine directory in the repository contains a cmake file for building and optionally installing the crogine library on Windows, Linux and macOS. Linux and macOS users should first install SDL2, FreeType and OpenAL from their package managers, as crogine depends on these. Running the cmake install command will install crogine to `/usr/local/lib` and `/usr/local/include` on unices, where the included FindCMAKE file will then look for subsequent projects. This is optional of course, and the library can be installed anywhere the user desires.
+
+On Windows the cmake file is untested with MinGW, though the repository does contain a solution for Visual Studio, as well as a copy of all the dependencies. It should suffice to just open the solution in Visual Studio and click 'build'.
+
+crogine can be build both as a static or dynamic library, with dynamic being the default choice. See the [cmake file]](https://github.com/fallahn/crogine/blob/master/crogine/CMakeLists.txt) for options on how to build static libraries.
+
 
 ### Samples
+Each sample requires that the crogine library first be built tand optionally installed. Then each sample has its own subsequent cmake file to build it. Some samples require further dependencies, such as Bullet Physics or tmxlite. See their respective cmake files for more information.
+
 * [Blocks](https://github.com/fallahn/crogine/tree/master/samples/blocks)  
 * [Crush](https://github.com/fallahn/crogine/tree/master/samples/crush)  
 * [Golf](https://github.com/fallahn/crogine/tree/master/samples/golf) - See [below...](https://github.com/fallahn/crogine/wiki#golf-game)  
@@ -16,4 +23,4 @@ The [mod kit](https://github.com/fallahn/crogine/tree/master/samples/golf/mod_ki
 Some guides on creating your own content for VGA golf:
 * [Custom Balls](https://github.com/fallahn/crogine/wiki/Custom-Golf-Balls)
 * Custom Avatars [(version 1.2.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars), [(version 1.3.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars-(version-1.3.0))
-* [Custom Courses](https://github.com/fallahn/crogine/wiki/Creating-a-course)
+* Custom Courses [Part 1](https://github.com/fallahn/crogine/wiki/Creating-a-course), [Part 2](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2)
