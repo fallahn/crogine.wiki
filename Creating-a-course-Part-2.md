@@ -26,7 +26,7 @@ To first bake the red-channel data, switch to Blender's shading workspace. Make 
 
 [[/images/guides/course/red_channel_bake.png|Red Channel]]
 
-In the render settings make sure to have Cycles set as the renderer and that `Selected to Active` is checked, as this means all selected objects will be baked down to the active bake plane. The materials for the terrain have been set so that the vertex colour will be ouput to the surface of the material. Click Bake and a greyscale image will be output to Image window. If you can't see this make sure that the 'bake' texture is selected for preview. Save the image to a file with a name like 'red_channel_output.png' or similar.
+In the render settings make sure to have Cycles set as the renderer and that `Selected to Active` is checked, as this means all selected objects will be baked down to the active bake plane. The materials for the terrain have been set so that the vertex colour will be ouput to the surface of the material. Click `Bake` and a greyscale image will be output to Image window. If you can't see this make sure that the 'bake' texture is selected for preview. Save the image to a file with a name like 'red_channel_output.png' or similar.
 
 [[/images/guides/course/red_channel_output.png|Red Channel Output]]
 
@@ -69,7 +69,7 @@ If the file paths say something like `set_me` then the custom properties outline
 
 With the hole complete, repeat the process as many times as needed. Because the configuration file allows specifiying a hole model it's entirely possible to create multiple holes with the same model, only placing the tee and pin in different positions. See the included `course_03` holes as an example - only two models are required for all 18 holes.
 
-To load the course in to the game a final configuration file needs to be created in the course directory, with the name `course.data`. This file describes a 'play list' of holes, allowing multiple different hole files to be reused in multiple courses. As an example `course_03` is also split into the front nine holes `course_03a` and back nine holes `course_03b` by simply listing only the front or back nine holes in the configuration file. The configuration file is a text file and can be created in your favourite text editor, as follows:
+To load the course in to the game a final configuration file needs to be created in the course directory, with the name `course.data`. This file describes a 'play list' of holes, allowing multiple hole files to be reused in multiple courses. As an example `course_03` is also split into the front nine holes `course_03a` and back nine holes `course_03b` by simply listing only the front or back nine holes in the configuration file. The configuration file is a text file and can be created in your favourite text editor, as follows:
 
     course course_03
     {
