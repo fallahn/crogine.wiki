@@ -10,7 +10,7 @@ crogine can be built both as a static or dynamic library, with dynamic being the
 
 
 ### Getting Started
-While there is currently no specific getting started guide for crogine, the ECS and general API is almost identical to that of its sister project, [xygine](https://github.com/fallahn/xygine). The [xygine wiki](https://github.com/fallahn/xygine/wiki) should give some insight into how the API was designed and intended to be used.
+While there is currently no specific getting started guide for crogine, the ECS and general API is almost identical to that of its sister project, [xygine](https://github.com/fallahn/xygine). The [xygine wiki](https://github.com/fallahn/xygine/wiki) should give some insight into how the API was designed and intended to be used. Of particular note are the [MessageBus](https://github.com/fallahn/xygine/wiki/Messages) and [CommandSystem](https://github.com/fallahn/xygine/wiki/Commands), both of which are functionally identical.
 
 
 ### Samples
@@ -34,13 +34,13 @@ Some guides on creating your own content for VGA golf:
 ### File Format Information
 
 ###### General
-- [Config File Format]()
-- [Sky Box File Format]()
+- [Config File Format](https://github.com/fallahn/crogine/wiki/Config-File-Format)
+- [Sky Box File Format](https://github.com/fallahn/crogine/wiki/Skybox-File-Format)
 - [Model Binary Format](https://github.com/fallahn/crogine/blob/master/editor/cro_model_binary.md)
 - [Model Definition Format](https://github.com/fallahn/crogine/blob/master/editor/model_definition_format.md)
-- [Sprite Sheets]()
-- [Audioscapes]()
-- [Particle Systems]()
+- [Sprite Sheets](https://github.com/fallahn/crogine/wiki/Sprite-Sheets)
+- [Audioscapes](https://github.com/fallahn/crogine/wiki/Audio-Scapes)
+- [Particle Systems](https://github.com/fallahn/crogine/wiki/Particle-Systems)
 
 
 ###### Golf
