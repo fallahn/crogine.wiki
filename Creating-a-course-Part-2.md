@@ -30,7 +30,7 @@ In the render settings make sure to have Cycles set as the renderer and that `Se
 
 [[/images/guides/course/red_channel_output.png|Red Channel Output]]
 
-If you also have a landscape sculpted with a height material applied you can repeat the above steps by first clicking the sculpted terrain, ctrl+clicking the bake plane and then clicking `Bake`. The heightmap material is configured to use vertex position data to create a height map texture. The texture output will proabably look a bit like a cloud. Save this as an image named `green_channel` or similar.
+If you also have a landscape sculpted with a height material applied you can repeat the above steps by first clicking the sculpted terrain, ctrl+clicking the bake plane and then clicking `Bake`. The heightmap material is configured to use vertex position data to create a height map texture. The texture output will probably look a bit like a cloud. Save this as an image named `green_channel` or similar.
 
 [[/images/guides/course/green_channel_output.png|Green Channel Output]]
 
