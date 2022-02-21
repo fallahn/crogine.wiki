@@ -30,13 +30,11 @@ In the render settings make sure to have Cycles set as the renderer and that `Se
 
 [[/images/guides/course/red_channel_output.png|Red Channel Output]]
 
-
 If you also have a landscape sculpted with a height material applied you can repeat the above steps by first clicking the sculpted terrain, ctrl+clicking the bake plane and then clicking `Bake`. The heightmap material is configured to use vertex position data to create a height map texture. The texture output will proabably look a bit like a cloud. Save this as an image named `green_channel` or similar.
 
 [[/images/guides/course/green_channel_output.png|Green Channel Output]]
 
-
-If you're only using the red channel then this is all that needs to be done. Rename the red channel file to something like `my_hole.png` and copy it to the `assets/golf/courses/my_course/` directory, where `my_course` is the name of your course. However if you have both red and green channel data then these need to be combined into a single image. This can be done using the same Editor with which the model file was converted. Launch the Editor then go to `tools->image combiner`. In the new window which opens select the red and green image files as appropriate. Then click `Save` to output the the combined image to `assets/golf/courses/my_course/my_hole.png`.
+Once you have one or both of the images, they need to be converted so that they are applied to the correct channels of a single image. This can be done using the same Editor software with which the model file was converted. Launch the Editor then go to `tools->image combiner`. In the new window which opens select the red and (optionally) green image files as appropriate. Then click `Save` to output the the combined image to `assets/golf/courses/my_course/my_hole.png`. This will make sure the 'red' image is written only to the red channel and 'green' image is written only to the green channel.
 
 [[/images/guides/course/image_combiner.png|Image Combiner]]
 
