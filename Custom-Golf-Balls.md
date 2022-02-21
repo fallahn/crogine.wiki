@@ -1,10 +1,8 @@
-# Custom Golf Balls
-
 This guide covers creating and adding your own golf balls to the [golf](https://fallahn.itch.io/vga-golf) game (VGA Golf). Golf balls can be chosen by the player during avatar creation, and can be shared between clients so that they appear in network games.
 
 
-#### The ball model
 
+#### The ball model
 Custom balls can be created in any 3D software which supports exporting to [glTF](https://www.khronos.org/gltf/), and in this guide we'll use the free software [Blender](https://www.blender.org/). To create custom balls you'll also need the game engine model importer, which can be built from source in `editor` directory of the [crogine repository](https://github.com/fallahn/crogine/tree/master/editor), or binaries for Windows can be downloaded in the mod-kit from [the itch.io](https://fallahn.itch.io/vga-golf) page. The mod-kit also contains a Blender project with a ball model template.
 
 The ball model geometry is very simple, and also needs very little detail. If you're not using Blender then it is important to note that the measurement units should be set to metres, and that the diametre of the ball is 0.042 units - ie 42mm across.
@@ -31,7 +29,6 @@ Note that any coordinate system that you use should be converted so that the Y a
 
 
 #### Importing the model
-
 Once the model is exported it needs to be converted to a file that crogine / VGA Golf can read. This is done with the model converter program, included either as part of the mod-kit download, or can be built from source in the `editor` directory of this repository.
 
 The very first time you run the editor you will need to set the working directory so that it knows where the assets of the golf game are. This can be done from `View->Options` then clicking `Browse` in the new window which appears. Browse to the directory where the golf game is installed, which *contains* the `assets` directory.
@@ -59,8 +56,8 @@ The model will re-open on success and, if you are not using an existing material
 Click `File->Save` to save the updated material, then close the importer.
 
 
-#### Ball Definition
 
+#### Ball Definition
 Finally, for the game to be able to see the new ball, we need to create a ball definition file. This is merely a text file which you can create in any plain-text editor, that contains some meta-data about the model. Open your favourite editor, such as notepad++, sublime text or whichever you prefer and create a new blank file. You can copy and paste the following into it, and modify it to suit your needs:
 
     ball
@@ -70,6 +67,6 @@ Finally, for the game to be able to see the new ball, we need to create a ball d
         uid = 45 //this must be unique. UIDs will be ignored if a ball file has already been loaded with the given UID
     }
 
-The tint colour is in normalised (0 - 1) values, as used by Blender and OpenGL. To convert an 8-bit colour simply divide the value for each channel by 255. For example `100 / 255 = 0.392`. Note that the 4th value MUST be 1, ie have an alpha value with no transparentcy. Ball models are synchronised across network games via their UIDs. If a ball has no matching UID on a client, then the default ball model is loaded. You must share your ball definition and model files with all clients should you want other players to be able to see them. Save the definition file to the `golf/assets/golf/balls/` directory with the extension `*.ball`. Run the golf game, and if you were successful the new ball will appear in the player customisation menu!
+The tint colour is in normalised (0 - 1) values, as used by Blender and OpenGL. To convert an 8-bit colour simply divide the value for each channel by 255. For example `100 / 255 = 0.392`. Note that the 4th value MUST be 1, ie have an alpha value with no transparency. Ball models are synchronised across network games via their UIDs. If a ball has no matching UID on a client, then the default ball model is loaded. This can usually be left blank as the first time a ball is loaded VGA Golf will generate a UID for you. You must share your ball definition and model files with all clients should you want other players to be able to see them. Save the definition file to the `golf/assets/golf/balls/` directory with the extension `*.ball`. Run the golf game, and if you were successful the new ball will appear in the player customisation menu!
 
 If you create any of your own balls, please share them either on [Twitter](https://twitter.com/TrederiaGames) or on the [VGA Golf](https://fallahn.itch.io/vga-golf) page as I would love to see them!
