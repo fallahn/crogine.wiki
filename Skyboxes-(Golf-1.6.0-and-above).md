@@ -1,6 +1,6 @@
 From version 1.6.0 the course definition file now refers to a skybox definition file instead of a cubemap definition. Previously the `skybox` property pointed to a `ccm` file, but the format has been updated so that it now contains a path to an `sbf` file, in crogine [config file](https://github.com/fallahn/crogine/wiki/Config-File-Format) format:
 
-    skybox = "assets/golf/skyboxes/springs.sbf"
+    skybox = "assets/golf/skyboxes/spring.sbf"
 
 The new format renders a 3D scene behind the golf course using the standard crogine model format, at approximately 1/64 the scale of the golf course. This is then scaled up to match when rendered in game. Note that although the skybox is rendered as a 3D scene it is rendered completely independently from the main golf game - in other words depth testing is not available when rendering the golf course, so care should be taken when rendering objects that overlap. Think of the skybox as a green screen or projection screen in a TV studio - while it is fully 3D and camera matched with the on-going game action, the game actors cannot interact with what is essentially a flat background from their point of view.
 
@@ -23,7 +23,7 @@ Once the models are exported and available in the `assets/golf/models/` director
         }
     }
 
-Note that the first two properties state the colour of the sky. The `sky_top` property is a normalised RGBA colour which is used when rendering the main sky above the world. The `sky_bottom` colours is used to render the horizon, between the water colour and `sky_top` colour. If either of these properties are omitted the game will fall back to default colours.
+Note that the first two properties state the colour of the sky. The `sky_top` property is a normalised RGBA colour which is used when rendering the main sky above the world. The `sky_bottom` colour is used to render the horizon, between the water colour and `sky_top` colour. If either of these properties are omitted the game will fall back to default colours.
 
 The `clouds` property was previously defined in the `course.data` file, and has now been moved to the skybox definition file. It contains a path pointing to the [sprite sheet](https://github.com/fallahn/crogine/wiki/Sprite-Sheets) containing the cloud sprites which are rendered across the top of the sky box (and move in the direction of the wind).
 
