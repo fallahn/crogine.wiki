@@ -28,7 +28,7 @@ Some guides on creating your own content for VGA golf:
 * [Custom Balls](https://github.com/fallahn/crogine/wiki/Custom-Golf-Balls)
 * Custom Avatars [(version 1.2.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars), [(version 1.3.0)](https://github.com/fallahn/crogine/wiki/Custom-Avatars-(version-1.3.0))
 * Custom Courses [Part 1](https://github.com/fallahn/crogine/wiki/Creating-a-course), [Part 2](https://github.com/fallahn/crogine/wiki/Creating-a-course-Part-2)
-
+* 3D Skyboxes [(from 1.6.0)](https://github.com/fallahn/crogine/wiki/Skyboxes-(Golf-1.6.0-and-above))
 
 
 ### File Format Information
